@@ -2,8 +2,8 @@ class Ffmpeg < Formula
   desc "Linux, git master, GPL, shared builds of FFmpeg by BtbN"
   homepage "https://github.com/BtbN/FFmpeg-Builds"
   url "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl-shared.tar.xz"
-  version "2026-12-12-12-49"
-  sha256 "5146c1f26fa27ffafde96148194aabd9273cca361006873003200e7a550bd5c6"
+  version "2026-12-13-12-49"
+  sha256 "37f7e29a17a4d2c258eae1816e3c6da2ecaeac548f540fb4ef8a507c379c586e"
   license "MIT"
 
   conflicts_with "ffmpeg", because: "alternate version of ffmpeg"
