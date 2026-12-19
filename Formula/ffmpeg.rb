@@ -3,7 +3,7 @@ class Ffmpeg < Formula
   homepage "https://github.com/BtbN/FFmpeg-Builds"
   url "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl-shared.tar.xz"
   version "2026-12-18-12-47"
-  sha256 "6b94e98caf7520504c77353ef112dfec5f09f44616eeb805aa888ac5c633e9c0"
+  sha256 "61bb6cfa48d3ab034e8e42c06f03a62143d6fbcd2b11444ba1e566873881a87e"
   license "MIT"
 
   conflicts_with "ffmpeg", because: "alternate version of ffmpeg"
