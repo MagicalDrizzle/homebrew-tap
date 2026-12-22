@@ -2,8 +2,8 @@ class FfmpegStatic < Formula
   desc "Linux, git master, GPL, static builds of FFmpeg by BtbN"
   homepage "https://github.com/BtbN/FFmpeg-Builds"
   url "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz"
-  version "2026-12-21-12-44"
-  sha256 "09a1ddb0effecedcaaa725a941dbc24996217006bdf97b69e1eac86d055c97a1"
+  version "2026-12-22-12-44"
+  sha256 "fea109d4da829605deaf31dbf07df090e241964d6bdf2a4583cf281d305fa09d"
   license "MIT"
 
   conflicts_with "ffmpeg", because: "alternate version of ffmpeg"
